@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29 02:42:50 JST",
+  "updated": "2026-11-29 07:57:46 JST",
   "source": "Premier League official standings (Pulselive)",
   "source_url": "https://sdp-prem-prod.premier-league-prod.pulselive.com/api/v5/competitions/8/seasons/2026/standings?live=false",
   "live_matches": [],
@@ -105,23 +105,23 @@
       "points": 15
     },
     {
-      "team": "Hull City",
+      "team": "Aston Villa",
       "rank": 11,
-      "played": 11,
+      "played": 12,
       "won": 3,
-      "drawn": 5,
+      "drawn": 6,
       "lost": 3,
-      "gd": 2,
-      "points": 14
+      "gd": -3,
+      "points": 15
     },
     {
-      "team": "Aston Villa",
+      "team": "Hull City",
       "rank": 12,
       "played": 11,
       "won": 3,
       "drawn": 5,
       "lost": 3,
-      "gd": -3,
+      "gd": 2,
       "points": 14
     },
     {
@@ -145,8 +145,18 @@
       "points": 12
     },
     {
-      "team": "Coventry City",
+      "team": "Ipswich Town",
       "rank": 15,
+      "played": 12,
+      "won": 3,
+      "drawn": 3,
+      "lost": 6,
+      "gd": -7,
+      "points": 12
+    },
+    {
+      "team": "Coventry City",
+      "rank": 16,
       "played": 12,
       "won": 4,
       "drawn": 0,
@@ -156,22 +166,12 @@
     },
     {
       "team": "Fulham",
-      "rank": 16,
+      "rank": 17,
       "played": 11,
       "won": 2,
       "drawn": 5,
       "lost": 4,
       "gd": -2,
-      "points": 11
-    },
-    {
-      "team": "Ipswich Town",
-      "rank": 17,
-      "played": 11,
-      "won": 3,
-      "drawn": 2,
-      "lost": 6,
-      "gd": -7,
       "points": 11
     },
     {
