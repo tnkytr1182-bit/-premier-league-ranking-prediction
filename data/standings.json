@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29 07:57:46 JST",
+  "updated": "2026-11-30 05:55:55 JST",
   "source": "Premier League official standings (Pulselive)",
   "source_url": "https://sdp-prem-prod.premier-league-prod.pulselive.com/api/v5/competitions/8/seasons/2026/standings?live=false",
   "live_matches": [],
@@ -7,46 +7,56 @@
     {
       "team": "Arsenal",
       "rank": 1,
-      "played": 11,
+      "played": 12,
       "won": 9,
-      "drawn": 1,
+      "drawn": 2,
       "lost": 1,
       "gd": 10,
-      "points": 28
-    },
-    {
-      "team": "Brighton & Hove Albion",
-      "rank": 2,
-      "played": 11,
-      "won": 7,
-      "drawn": 1,
-      "lost": 3,
-      "gd": 17,
-      "points": 22
+      "points": 29
     },
     {
       "team": "Manchester City",
-      "rank": 3,
-      "played": 11,
+      "rank": 2,
+      "played": 12,
       "won": 7,
-      "drawn": 1,
+      "drawn": 2,
       "lost": 3,
       "gd": 8,
+      "points": 23
+    },
+    {
+      "team": "Brighton & Hove Albion",
+      "rank": 3,
+      "played": 12,
+      "won": 7,
+      "drawn": 1,
+      "lost": 4,
+      "gd": 16,
       "points": 22
     },
     {
       "team": "Liverpool",
       "rank": 4,
-      "played": 11,
+      "played": 12,
       "won": 6,
-      "drawn": 3,
+      "drawn": 4,
       "lost": 2,
       "gd": 8,
+      "points": 22
+    },
+    {
+      "team": "AFC Bournemouth",
+      "rank": 5,
+      "played": 12,
+      "won": 6,
+      "drawn": 3,
+      "lost": 3,
+      "gd": 5,
       "points": 21
     },
     {
       "team": "Brentford",
-      "rank": 5,
+      "rank": 6,
       "played": 12,
       "won": 5,
       "drawn": 5,
@@ -56,7 +66,7 @@
     },
     {
       "team": "Leeds United",
-      "rank": 6,
+      "rank": 7,
       "played": 12,
       "won": 5,
       "drawn": 5,
@@ -65,18 +75,38 @@
       "points": 20
     },
     {
-      "team": "AFC Bournemouth",
-      "rank": 7,
-      "played": 11,
+      "team": "Tottenham Hotspur",
+      "rank": 8,
+      "played": 12,
       "won": 5,
       "drawn": 3,
-      "lost": 3,
-      "gd": 4,
+      "lost": 4,
+      "gd": 3,
       "points": 18
     },
     {
+      "team": "Hull City",
+      "rank": 9,
+      "played": 12,
+      "won": 4,
+      "drawn": 5,
+      "lost": 3,
+      "gd": 3,
+      "points": 17
+    },
+    {
+      "team": "Everton",
+      "rank": 10,
+      "played": 12,
+      "won": 4,
+      "drawn": 5,
+      "lost": 3,
+      "gd": -2,
+      "points": 17
+    },
+    {
       "team": "Chelsea",
-      "rank": 8,
+      "rank": 11,
       "played": 12,
       "won": 5,
       "drawn": 1,
@@ -85,54 +115,24 @@
       "points": 16
     },
     {
-      "team": "Everton",
-      "rank": 9,
-      "played": 11,
+      "team": "Newcastle United",
+      "rank": 12,
+      "played": 12,
       "won": 4,
       "drawn": 4,
-      "lost": 3,
+      "lost": 4,
       "gd": -2,
       "points": 16
     },
     {
-      "team": "Tottenham Hotspur",
-      "rank": 10,
-      "played": 11,
-      "won": 4,
-      "drawn": 3,
-      "lost": 4,
-      "gd": 1,
-      "points": 15
-    },
-    {
       "team": "Aston Villa",
-      "rank": 11,
+      "rank": 13,
       "played": 12,
       "won": 3,
       "drawn": 6,
       "lost": 3,
       "gd": -3,
       "points": 15
-    },
-    {
-      "team": "Hull City",
-      "rank": 12,
-      "played": 11,
-      "won": 3,
-      "drawn": 5,
-      "lost": 3,
-      "gd": 2,
-      "points": 14
-    },
-    {
-      "team": "Newcastle United",
-      "rank": 13,
-      "played": 11,
-      "won": 3,
-      "drawn": 4,
-      "lost": 4,
-      "gd": -3,
-      "points": 13
     },
     {
       "team": "Nottingham Forest",
@@ -167,21 +167,21 @@
     {
       "team": "Fulham",
       "rank": 17,
-      "played": 11,
+      "played": 12,
       "won": 2,
       "drawn": 5,
-      "lost": 4,
-      "gd": -2,
+      "lost": 5,
+      "gd": -3,
       "points": 11
     },
     {
       "team": "Sunderland",
       "rank": 18,
-      "played": 11,
+      "played": 12,
       "won": 2,
       "drawn": 3,
-      "lost": 6,
-      "gd": -9,
+      "lost": 7,
+      "gd": -11,
       "points": 9
     },
     {
@@ -197,11 +197,11 @@
     {
       "team": "Crystal Palace",
       "rank": 20,
-      "played": 11,
+      "played": 12,
       "won": 2,
       "drawn": 1,
-      "lost": 8,
-      "gd": -15,
+      "lost": 9,
+      "gd": -16,
       "points": 7
     }
   ]
