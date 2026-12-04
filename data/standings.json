@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04 03:02:37 JST",
+  "updated": "2026-12-04 18:37:09 JST",
   "source": "Premier League official standings (Pulselive)",
   "source_url": "https://sdp-prem-prod.premier-league-prod.pulselive.com/api/v5/competitions/8/seasons/2026/standings?live=false",
   "live_matches": [],
@@ -75,8 +75,18 @@
       "points": 20
     },
     {
-      "team": "Chelsea",
+      "team": "Tottenham Hotspur",
       "rank": 8,
+      "played": 13,
+      "won": 5,
+      "drawn": 4,
+      "lost": 4,
+      "gd": 3,
+      "points": 19
+    },
+    {
+      "team": "Chelsea",
+      "rank": 9,
       "played": 13,
       "won": 6,
       "drawn": 1,
@@ -86,7 +96,7 @@
     },
     {
       "team": "Newcastle United",
-      "rank": 9,
+      "rank": 10,
       "played": 13,
       "won": 5,
       "drawn": 4,
@@ -96,21 +106,11 @@
     },
     {
       "team": "Hull City",
-      "rank": 10,
+      "rank": 11,
       "played": 13,
       "won": 4,
       "drawn": 6,
       "lost": 3,
-      "gd": 3,
-      "points": 18
-    },
-    {
-      "team": "Tottenham Hotspur",
-      "rank": 11,
-      "played": 12,
-      "won": 5,
-      "drawn": 3,
-      "lost": 4,
       "gd": 3,
       "points": 18
     },
@@ -155,24 +155,24 @@
       "points": 13
     },
     {
-      "team": "Ipswich Town",
+      "team": "Fulham",
       "rank": 16,
+      "played": 13,
+      "won": 2,
+      "drawn": 6,
+      "lost": 5,
+      "gd": -3,
+      "points": 12
+    },
+    {
+      "team": "Ipswich Town",
+      "rank": 17,
       "played": 13,
       "won": 3,
       "drawn": 3,
       "lost": 7,
       "gd": -9,
       "points": 12
-    },
-    {
-      "team": "Fulham",
-      "rank": 17,
-      "played": 12,
-      "won": 2,
-      "drawn": 5,
-      "lost": 5,
-      "gd": -3,
-      "points": 11
     },
     {
       "team": "Sunderland",
