@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04 18:37:09 JST",
+  "updated": "2026-12-06 00:35:25 JST",
   "source": "Premier League official standings (Pulselive)",
   "source_url": "https://sdp-prem-prod.premier-league-prod.pulselive.com/api/v5/competitions/8/seasons/2026/standings?live=false",
   "live_matches": [],
@@ -27,11 +27,11 @@
     {
       "team": "Liverpool",
       "rank": 3,
-      "played": 13,
+      "played": 14,
       "won": 7,
       "drawn": 4,
-      "lost": 2,
-      "gd": 9,
+      "lost": 3,
+      "gd": 6,
       "points": 25
     },
     {
@@ -55,8 +55,18 @@
       "points": 22
     },
     {
-      "team": "Brentford",
+      "team": "Chelsea",
       "rank": 6,
+      "played": 14,
+      "won": 7,
+      "drawn": 1,
+      "lost": 6,
+      "gd": 3,
+      "points": 22
+    },
+    {
+      "team": "Brentford",
+      "rank": 7,
       "played": 13,
       "won": 5,
       "drawn": 6,
@@ -66,7 +76,7 @@
     },
     {
       "team": "Leeds United",
-      "rank": 7,
+      "rank": 8,
       "played": 13,
       "won": 5,
       "drawn": 5,
@@ -76,22 +86,12 @@
     },
     {
       "team": "Tottenham Hotspur",
-      "rank": 8,
+      "rank": 9,
       "played": 13,
       "won": 5,
       "drawn": 4,
       "lost": 4,
       "gd": 3,
-      "points": 19
-    },
-    {
-      "team": "Chelsea",
-      "rank": 9,
-      "played": 13,
-      "won": 6,
-      "drawn": 1,
-      "lost": 6,
-      "gd": 0,
       "points": 19
     },
     {
