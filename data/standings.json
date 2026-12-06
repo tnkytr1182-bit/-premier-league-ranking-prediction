@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06 08:59:22 JST",
+  "updated": "2026-12-07 01:28:10 JST",
   "source": "Premier League official standings (Pulselive)",
   "source_url": "https://sdp-prem-prod.premier-league-prod.pulselive.com/api/v5/competitions/8/seasons/2026/standings?live=false",
   "live_matches": [],
@@ -105,18 +105,8 @@
       "points": 19
     },
     {
-      "team": "Newcastle United",
-      "rank": 11,
-      "played": 13,
-      "won": 5,
-      "drawn": 4,
-      "lost": 4,
-      "gd": -1,
-      "points": 19
-    },
-    {
       "team": "Aston Villa",
-      "rank": 12,
+      "rank": 11,
       "played": 14,
       "won": 4,
       "drawn": 7,
@@ -125,14 +115,24 @@
       "points": 19
     },
     {
+      "team": "Newcastle United",
+      "rank": 12,
+      "played": 14,
+      "won": 5,
+      "drawn": 4,
+      "lost": 5,
+      "gd": -2,
+      "points": 19
+    },
+    {
       "team": "Everton",
       "rank": 13,
-      "played": 13,
+      "played": 14,
       "won": 4,
-      "drawn": 5,
+      "drawn": 6,
       "lost": 4,
       "gd": -3,
-      "points": 17
+      "points": 18
     },
     {
       "team": "Coventry City",
@@ -157,12 +157,12 @@
     {
       "team": "Fulham",
       "rank": 16,
-      "played": 13,
+      "played": 14,
       "won": 2,
-      "drawn": 6,
+      "drawn": 7,
       "lost": 5,
       "gd": -3,
-      "points": 12
+      "points": 13
     },
     {
       "team": "Ipswich Town",
@@ -175,24 +175,24 @@
       "points": 12
     },
     {
-      "team": "Manchester United",
+      "team": "Sunderland",
       "rank": 18,
+      "played": 14,
+      "won": 3,
+      "drawn": 3,
+      "lost": 8,
+      "gd": -11,
+      "points": 12
+    },
+    {
+      "team": "Manchester United",
+      "rank": 19,
       "played": 14,
       "won": 2,
       "drawn": 5,
       "lost": 7,
       "gd": -12,
       "points": 11
-    },
-    {
-      "team": "Sunderland",
-      "rank": 19,
-      "played": 13,
-      "won": 2,
-      "drawn": 3,
-      "lost": 8,
-      "gd": -12,
-      "points": 9
     },
     {
       "team": "Crystal Palace",
