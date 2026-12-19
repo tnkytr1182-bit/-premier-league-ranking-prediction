@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15 17:25:35 JST",
+  "updated": "2026-12-19 23:42:33 JST",
   "source": "Premier League official standings (Pulselive)",
   "source_url": "https://sdp-prem-prod.premier-league-prod.pulselive.com/api/v5/competitions/8/seasons/2026/standings?live=false",
   "live_matches": [],
@@ -47,25 +47,25 @@
     {
       "team": "Brentford",
       "rank": 5,
-      "played": 15,
+      "played": 16,
       "won": 6,
       "drawn": 7,
-      "lost": 2,
-      "gd": 15,
+      "lost": 3,
+      "gd": 12,
+      "points": 25
+    },
+    {
+      "team": "Newcastle United",
+      "rank": 6,
+      "played": 16,
+      "won": 7,
+      "drawn": 4,
+      "lost": 5,
+      "gd": 4,
       "points": 25
     },
     {
       "team": "Hull City",
-      "rank": 6,
-      "played": 15,
-      "won": 6,
-      "drawn": 6,
-      "lost": 3,
-      "gd": 7,
-      "points": 24
-    },
-    {
-      "team": "Leeds United",
       "rank": 7,
       "played": 15,
       "won": 6,
@@ -75,8 +75,18 @@
       "points": 24
     },
     {
-      "team": "Chelsea",
+      "team": "Leeds United",
       "rank": 8,
+      "played": 15,
+      "won": 6,
+      "drawn": 6,
+      "lost": 3,
+      "gd": 7,
+      "points": 24
+    },
+    {
+      "team": "Chelsea",
+      "rank": 9,
       "played": 15,
       "won": 7,
       "drawn": 2,
@@ -86,22 +96,12 @@
     },
     {
       "team": "Aston Villa",
-      "rank": 9,
+      "rank": 10,
       "played": 15,
       "won": 5,
       "drawn": 7,
       "lost": 3,
       "gd": 4,
-      "points": 22
-    },
-    {
-      "team": "Newcastle United",
-      "rank": 10,
-      "played": 15,
-      "won": 6,
-      "drawn": 4,
-      "lost": 5,
-      "gd": 1,
       "points": 22
     },
     {
