@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21 01:11:46 JST",
+  "updated": "2026-12-21 05:08:08 JST",
   "source": "Premier League official standings (Pulselive)",
   "source_url": "https://sdp-prem-prod.premier-league-prod.pulselive.com/api/v5/competitions/8/seasons/2026/standings?live=false",
   "live_matches": [],
@@ -7,12 +7,12 @@
     {
       "team": "Arsenal",
       "rank": 1,
-      "played": 15,
-      "won": 10,
+      "played": 16,
+      "won": 11,
       "drawn": 4,
       "lost": 1,
-      "gd": 13,
-      "points": 34
+      "gd": 14,
+      "points": 37
     },
     {
       "team": "Manchester City",
@@ -197,11 +197,11 @@
     {
       "team": "Manchester United",
       "rank": 20,
-      "played": 15,
+      "played": 16,
       "won": 2,
       "drawn": 5,
-      "lost": 8,
-      "gd": -13,
+      "lost": 9,
+      "gd": -14,
       "points": 11
     }
   ]
