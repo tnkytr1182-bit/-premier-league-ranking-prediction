@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20 06:54:52 JST",
+  "updated": "2026-12-21 01:11:46 JST",
   "source": "Premier League official standings (Pulselive)",
   "source_url": "https://sdp-prem-prod.premier-league-prod.pulselive.com/api/v5/competitions/8/seasons/2026/standings?live=false",
   "live_matches": [],
@@ -25,24 +25,24 @@
       "points": 31
     },
     {
-      "team": "Liverpool",
+      "team": "Brighton & Hove Albion",
       "rank": 3,
+      "played": 16,
+      "won": 9,
+      "drawn": 3,
+      "lost": 4,
+      "gd": 21,
+      "points": 30
+    },
+    {
+      "team": "Liverpool",
+      "rank": 4,
       "played": 16,
       "won": 8,
       "drawn": 5,
       "lost": 3,
       "gd": 7,
       "points": 29
-    },
-    {
-      "team": "Brighton & Hove Albion",
-      "rank": 4,
-      "played": 15,
-      "won": 8,
-      "drawn": 3,
-      "lost": 4,
-      "gd": 17,
-      "points": 27
     },
     {
       "team": "Leeds United",
@@ -125,18 +125,28 @@
       "points": 20
     },
     {
-      "team": "Everton",
+      "team": "Nottingham Forest",
       "rank": 13,
-      "played": 15,
+      "played": 16,
       "won": 4,
       "drawn": 6,
-      "lost": 5,
+      "lost": 6,
       "gd": -4,
       "points": 18
     },
     {
-      "team": "Coventry City",
+      "team": "Everton",
       "rank": 14,
+      "played": 16,
+      "won": 4,
+      "drawn": 6,
+      "lost": 6,
+      "gd": -5,
+      "points": 18
+    },
+    {
+      "team": "Coventry City",
+      "rank": 15,
       "played": 16,
       "won": 5,
       "drawn": 1,
@@ -145,18 +155,18 @@
       "points": 16
     },
     {
-      "team": "Nottingham Forest",
-      "rank": 15,
-      "played": 15,
+      "team": "Sunderland",
+      "rank": 16,
+      "played": 16,
       "won": 3,
-      "drawn": 6,
-      "lost": 6,
-      "gd": -5,
-      "points": 15
+      "drawn": 5,
+      "lost": 8,
+      "gd": -11,
+      "points": 14
     },
     {
       "team": "Fulham",
-      "rank": 16,
+      "rank": 17,
       "played": 16,
       "won": 2,
       "drawn": 7,
@@ -165,43 +175,33 @@
       "points": 13
     },
     {
-      "team": "Sunderland",
-      "rank": 17,
-      "played": 15,
+      "team": "Crystal Palace",
+      "rank": 18,
+      "played": 16,
       "won": 3,
-      "drawn": 4,
-      "lost": 8,
-      "gd": -11,
-      "points": 13
+      "drawn": 3,
+      "lost": 10,
+      "gd": -16,
+      "points": 12
     },
     {
       "team": "Ipswich Town",
-      "rank": 18,
-      "played": 15,
+      "rank": 19,
+      "played": 16,
       "won": 3,
       "drawn": 3,
-      "lost": 9,
-      "gd": -13,
+      "lost": 10,
+      "gd": -17,
       "points": 12
     },
     {
       "team": "Manchester United",
-      "rank": 19,
+      "rank": 20,
       "played": 15,
       "won": 2,
       "drawn": 5,
       "lost": 8,
       "gd": -13,
-      "points": 11
-    },
-    {
-      "team": "Crystal Palace",
-      "rank": 20,
-      "played": 15,
-      "won": 3,
-      "drawn": 2,
-      "lost": 10,
-      "gd": -16,
       "points": 11
     }
   ]
