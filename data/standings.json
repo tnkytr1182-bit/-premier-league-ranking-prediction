@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31 10:57:39 JST",
+  "updated": "2027-01-02 09:36:56 JST",
   "source": "Premier League official standings (Pulselive)",
   "source_url": "https://sdp-prem-prod.premier-league-prod.pulselive.com/api/v5/competitions/8/seasons/2026/standings?live=false",
   "live_matches": [],
@@ -35,24 +35,24 @@
       "points": 34
     },
     {
-      "team": "Liverpool",
+      "team": "Leeds United",
       "rank": 4,
+      "played": 19,
+      "won": 9,
+      "drawn": 6,
+      "lost": 4,
+      "gd": 15,
+      "points": 33
+    },
+    {
+      "team": "Liverpool",
+      "rank": 5,
       "played": 18,
       "won": 9,
       "drawn": 6,
       "lost": 3,
       "gd": 10,
       "points": 33
-    },
-    {
-      "team": "Leeds United",
-      "rank": 5,
-      "played": 18,
-      "won": 8,
-      "drawn": 6,
-      "lost": 4,
-      "gd": 13,
-      "points": 30
     },
     {
       "team": "Brentford",
@@ -137,11 +137,11 @@
     {
       "team": "Everton",
       "rank": 14,
-      "played": 18,
+      "played": 19,
       "won": 4,
       "drawn": 7,
-      "lost": 7,
-      "gd": -7,
+      "lost": 8,
+      "gd": -9,
       "points": 19
     },
     {
