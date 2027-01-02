@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02 09:36:56 JST",
+  "updated": "2027-01-02 23:31:31 JST",
   "source": "Premier League official standings (Pulselive)",
   "source_url": "https://sdp-prem-prod.premier-league-prod.pulselive.com/api/v5/competitions/8/seasons/2026/standings?live=false",
   "live_matches": [],
@@ -15,24 +15,24 @@
       "points": 41
     },
     {
-      "team": "Manchester City",
+      "team": "Brighton & Hove Albion",
       "rank": 2,
+      "played": 19,
+      "won": 11,
+      "drawn": 4,
+      "lost": 4,
+      "gd": 27,
+      "points": 37
+    },
+    {
+      "team": "Manchester City",
+      "rank": 3,
       "played": 18,
       "won": 10,
       "drawn": 5,
       "lost": 3,
       "gd": 12,
       "points": 35
-    },
-    {
-      "team": "Brighton & Hove Albion",
-      "rank": 3,
-      "played": 18,
-      "won": 10,
-      "drawn": 4,
-      "lost": 4,
-      "gd": 25,
-      "points": 34
     },
     {
       "team": "Leeds United",
@@ -145,23 +145,23 @@
       "points": 19
     },
     {
-      "team": "Manchester United",
+      "team": "Sunderland",
       "rank": 15,
       "played": 18,
       "won": 4,
       "drawn": 5,
       "lost": 9,
-      "gd": -10,
+      "gd": -11,
       "points": 17
     },
     {
-      "team": "Sunderland",
+      "team": "Manchester United",
       "rank": 16,
-      "played": 18,
+      "played": 19,
       "won": 4,
       "drawn": 5,
-      "lost": 9,
-      "gd": -11,
+      "lost": 10,
+      "gd": -12,
       "points": 17
     },
     {
